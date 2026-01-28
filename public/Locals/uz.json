@@ -1,0 +1,33 @@
+{
+    "saidbar": {
+  "link": "Boshqaruv paneli",
+  "link1": "Talabalar",
+  "link2": "O‘qituvchilar",
+  "link3": "Hujjatlar",
+  "link4": "Statistika",
+  "link5": "Kalendar",
+  "link6": "Chiqish"
+},
+
+
+"student":{
+    "text": "Fakultet:",
+    "text1": "Axborot texnologiyalari:",
+    "text2": "Guruh:",
+    "text3": "214-guruh:",
+    "text4": "Sana:",
+    "btn": "Yopish:",
+    "moreDetails": "Batafsil",
+    "ourGroup": "Bizning guruh",
+    "ourTeachers": "Bizning ustozlar"
+},
+
+"dashboard":{
+    "title": "Dashboard Statistika",
+    "title1":"Haftalik Kirim (Bar)",
+    "title2":"Oylik O'sish Dinamikasi (Area)"
+}
+
+
+}
+

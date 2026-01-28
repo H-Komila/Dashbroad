@@ -1,0 +1,33 @@
+{
+    "saidbar":{
+        "link": "Dashboard",
+        "link1": "Students",
+        "link2": "Teachers",
+        "link3": "Documents",
+        "link4": "Statistics",
+        "link5": "Calendar",
+        "link6": "Logout"
+        
+    },
+
+    "student": {
+  "text": "Faculty:",
+  "text1": "Information Technologies:",
+  "text2": "Group:",
+  "text3": "Group 214:",
+  "text4": "Date:",
+  "btn": "Close:",
+  "moreDetails": "More Details",
+  "ourGroup": "Our Group",
+"ourTeachers": "Our Teachers"
+ 
+},
+
+"dashboard": {
+  "title": "Dashboard Statistics",
+  "title1": "Weekly Income (Bar)",
+  "title2": "Monthly Growth Dynamics (Area)"
+}
+
+
+}
